@@ -40,7 +40,8 @@ Thumbs.db
 htmlcov/
 .pytest_cache/
 .tox/
-.nox/
+
+.nox/ 
 
 # Build / packaging
 build/
